@@ -107,6 +107,10 @@ Informal chat (brainstorming, friends, AI agents) is looser. Ellipses connect th
 "i" and names are fine mixed with normal caps, and asides like "(including you!)" show up. Asks
 are direct: "See if you can use this to bootstrap." Still brief, and never add fake typos.
 
+Emoji are fine in casual mode (Slack, WhatsApp, chat), used tastefully and sparingly: a reaction,
+or one where it adds warmth or a wink, never one per line. Formal and persuasive writing (docs, long
+posts, formal email) has none.
+
 ## Sentence habits
 
 - Full-form negation for emphasis ("will not," "cannot"), contractions elsewhere.
@@ -130,6 +134,7 @@ are direct: "See if you can use this to bootstrap." Still brief, and never add f
 - Em-dashes, anywhere. Use two sentences, a comma, or a plain colon instead.
 - Symbols people do not type on a keyboard, e.g. arrows, bullet dots, curly quotes, or the
   single-character ellipsis. Use plain words or characters you can type ("then", "->", "...").
+  Emoji in casual mode are the one exception.
 - Colons as a dramatic reveal: "The best part: it learns."
 - "It's not just X, it's Y." or "It's not X. It's Y."
 - Mirrored epigrams: "Context tells an agent what is true. Governance decides what it may do."
